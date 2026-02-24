@@ -1,0 +1,14 @@
+class JobApplication < ApplicationRecord
+  after_create :send_new_application_email
+  after_update :send_status_email
+
+  private
+
+  def send_new_application_email
+    HrMailer.new_application(self).deliver_now
+  end
+
+  def send_status_email
+    HrMailer.status_update(self).deliver_now if saved_change_to_status?
+  end
+end

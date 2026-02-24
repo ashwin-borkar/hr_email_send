@@ -1,0 +1,39 @@
+application = JobApplication.last
+
+HrMailer::HR_EMAILS[:support].each do |email|
+  HrMailer.send_application(application, :support, email).deliver_now
+end
+
+
+support: ["joel.g@megthink.com","teamhr@rapidinnovation.dev","vaibhavi.b@anurasystems.com","harleen.kaur@diresurveillance.com","deepthi.pilli@gaallasoft.com","manikandan.c@vdartinc.com","sowrab.shetty@zeeglosoftware.com","techtalenthunt@resource-excellence.com","krutika.aher1@winjit.com","Suraj.kamboj@oriconsul-india.com","nistha.trivedi@viewtrade.in","Laxmi.sh@peoplefy.com","shilakha.s@acldigital.com","amrutha.s@nuaav.com","sonakshi.agarwal@orcapod.work","akshay.soni@designnex.com","saloni.samant@unionsystechnologies.com","recruitment@allprotrainings.com", "bharteesahare1998@gmail.com"]
+ 
+[joel.g@megthink.com, teamhr@rapidinnovation.dev, vaibhavi.b@anurasystems.com, harleen.kaur@diresurveillance.com, deepthi.pilli@gaallasoft.com, manikandan.c@vdartinc.com, sowrab.shetty@zeeglosoftware.com, deepthi.pilli@gaallasoft.com, joel.g@megthink.com, techtalenthunt@resource-excellence.com, krutika.aher1@winjit.com, Suraj.kamboj@oriconsul-india.com, Suraj.kamboj@oriconsul-india.com, deepthi.pilli@gaallasoft.com, nistha.trivedi@viewtrade.in, Laxmi.sh@peoplefy.com, shilakha.s@acldigital.com, amrutha.s@nuaav.com, sonakshi.agarwal@orcapod.work, akshay.soni@designnex.com, saloni.samant@unionsystechnologies.com, recruitment@allprotrainings.com]
+
+# it support engineer
+application = JobApplication.last
+
+HrMailer::HR_EMAILS[:it_support_engineer].each do |email|
+  HrMailer.send_application(application, :it_support_engineer, email).deliver_now
+end
+
+application = JobApplication.last
+
+HrMailer::HR_EMAILS[:data_analyst].each do |email|
+  HrMailer.send_application(application, :data_analyst, email).deliver_now
+end
+
+# full stack
+application = JobApplication.last
+
+HrMailer::HR_EMAILS[:full_stack].each do |email|
+  HrMailer.send_application(application, :full_stack, email).deliver_now
+end
+
+
+# ror full stack
+application = JobApplication.last
+
+HrMailer::HR_EMAILS[:ruby_on_rails].each do |email|
+  HrMailer.send_application(application, :ruby_on_rails, email).deliver_now
+end
+
